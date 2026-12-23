@@ -1,0 +1,34 @@
+/* All colours, fonts and spacing live here. */
+:root {
+  /* Golden backgrounds */
+  --bg-light: #F3E3B3;
+  --bg-deep: #E9CF86;
+  --card: #FBF1D0;
+  --gold: #C99A2E;
+  --gold-soft: rgba(201, 154, 46, 0.35);
+  --gold-bright: #F0D07A;
+
+  /* Red text */
+  --heading: #9B1B1F;
+  --body: #7A1217;
+  --red-deep: #6E0F14;
+  --button-bg: #9B1B1F;
+  --button-label: #FBF1D0;
+  --lineart-gold: #A87B14;
+  --lineart-red: #9B1B1F;
+
+  --font-heading: "Cormorant Garamond", "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sanskrit: "Tiro Devanagari Sanskrit", "Noto Serif Devanagari", "Nirmala UI", serif;
+  --font-body: "Lato", "Poppins", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: 4rem;
+  --radius: 18px;
+  --pill: 999px;
+  --shadow: 0 10px 30px rgba(110, 15, 20, 0.12);
+  --max: 1080px;
+  --topbar-h: 7.5rem;
+}

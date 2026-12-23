@@ -1,0 +1,76 @@
+/* Hero */
+.hero { min-height: 100svh; padding-top: calc(var(--topbar-h) + var(--space-2)); }
+.invocation { font-family: var(--font-heading); font-style: italic; font-size: 1.35rem; color: var(--heading); }
+.arch { width: 180px; margin: var(--space-2) auto var(--space-3); padding: 7px; border: 3px solid var(--gold); border-radius: 999px 999px 20px 20px; background: var(--card); box-shadow: var(--shadow); position: relative; }
+.arch::before { content: ""; position: absolute; inset: -11px; border: 1px solid var(--gold); border-radius: 999px 999px 26px 26px; pointer-events: none; }
+.photo--arch { border-radius: 999px 999px 12px 12px; }
+/* The whole Ganesh Ji picture stays visible, never cropped */
+.photo--arch img { object-fit: contain; background: var(--card); }
+.photo--arch .photo__label { font-size: 0.8rem; padding: var(--space-1); }
+.shloka { font-family: var(--font-sanskrit); font-size: clamp(1rem, 4.4vw, 1.3rem); line-height: 1.9; color: var(--heading); white-space: pre-line; margin-bottom: var(--space-3); }
+.announcement { font-size: 1.05rem; max-width: 32rem; margin: 0 auto var(--space-3); text-wrap: balance; }
+.couples { display: grid; grid-template-columns: minmax(0, 1fr) 1px minmax(0, 1fr); gap: var(--space-2); max-width: 46rem; margin: 0 auto var(--space-3); }
+.couple { display: flex; flex-direction: column; justify-content: center; }
+.couple__names { font-size: clamp(1.5rem, 5.6vw, 2.6rem); line-height: 1.15; }
+.couple__names > span { display: block; }
+.couple__names .amp { color: var(--heading); font-style: italic; font-size: 0.75em; }
+.couple__names .tbd { font-size: 0.6em; }
+.couple__job { font-family: var(--font-body); font-weight: 400; font-size: 0.85rem; color: var(--body); margin-top: var(--space-1); }
+.couples__rule { background: linear-gradient(transparent, var(--gold) 20% 80%, transparent); }
+.hero__date { font-weight: 700; }
+.scroll-hint { display: inline-flex; flex-direction: column; align-items: center; gap: 0.4rem; font-size: 0.85rem; text-decoration: none; color: var(--body); }
+.scroll-hint__line { width: 1px; height: 2.5rem; background: var(--gold); animation: nudge 2s ease-in-out infinite; }
+@keyframes nudge { 50% { transform: translateY(6px); } }
+
+/* Stories */
+.story { position: relative; overflow: hidden; padding: var(--space-4) var(--space-3); }
+.story > :not(.lineart) { position: relative; }
+.lineart { position: absolute; left: 0; top: 1.5rem; width: 100%; height: 300px; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; opacity: 0.17; pointer-events: none; }
+.story--law .lineart { stroke: var(--lineart-red); }
+.story--eng .lineart { stroke: var(--lineart-gold); opacity: 0.3; }
+.frame { width: min(100%, 270px); margin: 0 auto var(--space-3); padding: 8px; background: var(--card); border: 2px solid var(--gold); border-radius: 14px; }
+.frame .photo { border-radius: 8px; }
+.story h3 { font-size: 1.9rem; }
+.story__job { font-weight: 700; font-size: 0.9rem; margin-top: 0.3rem; }
+.story p:last-child { max-width: 28rem; margin: 0 auto; }
+
+/* Family */
+.family { overflow: hidden; }
+.sprig { position: absolute; top: 12%; width: 56px; height: 200px; fill: none; stroke: var(--gold); stroke-width: 1.6; opacity: 0.6; pointer-events: none; }
+.sprig .leaf { fill: var(--gold-soft); }
+.sprig--left { left: -20px; }
+.sprig--right { right: -20px; transform: scaleX(-1); }
+.ornate h3 { font-size: 1.75rem; margin-bottom: var(--space-2); }
+.ornate--main { max-width: 640px; margin: var(--space-4) auto 0; }
+.label { font-size: 0.82rem; margin-bottom: 0.2rem; }
+.person { font-family: var(--font-heading); font-size: 1.25rem; font-weight: 600; line-height: 1.35; margin-bottom: 0.3rem; text-wrap: balance; }
+.person--lead { font-size: 1.5rem; font-weight: 700; color: var(--heading); }
+.place { font-size: 0.92rem; margin: 0; }
+
+/* RSVP + footer */
+.help { margin-top: var(--space-3); }
+.help a, .footer a { font-weight: 700; white-space: nowrap; }
+.footer { text-align: center; padding: var(--space-4) var(--space-2) calc(var(--space-4) + env(safe-area-inset-bottom)); border-top: 1px solid var(--gold); background: var(--card); }
+.footer__sign { font-family: var(--font-heading); font-size: 1.6rem; font-weight: 700; color: var(--heading); text-wrap: balance; }
+.footer__tag { font-weight: 700; margin: 0; }
+.noscript { text-align: center; padding: 8rem 1rem 0; }
+
+/* Background decoration */
+.hero, .stories, .event, .rsvp { overflow: hidden; isolation: isolate; }
+.toran { position: absolute; top: 0; left: 0; right: 0; height: 72px; background: url("../assets/icons/toran.svg") repeat-x center top / 120px 72px; pointer-events: none; }
+.mandala { position: absolute; z-index: -1; width: 340px; height: 340px; fill: none; stroke: var(--gold); stroke-width: 1.5; opacity: 0.38; pointer-events: none; animation: spin 140s linear infinite; }
+.mandala--hero-l { left: -220px; top: 22%; }
+.mandala--hero-r { right: -220px; top: 58%; }
+.mandala--stories { right: -190px; top: -90px; }
+.mandala--event { left: -190px; top: -60px; }
+.mandala--rsvp { right: -170px; bottom: -110px; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.diyas { height: 56px; background: url("../assets/icons/diya.svg") repeat-x center bottom / 90px 56px; }
+
+/* Scroll reveal */
+.js .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.7s ease, transform 0.7s ease, box-shadow 0.25s; }
+.js .reveal.is-visible { opacity: 1; transform: none; }
+.js .card.reveal.is-visible:hover, .js .ornate.reveal.is-visible:hover { transform: translateY(-4px); }
+@media (prefers-reduced-motion: reduce) {
+  .js .reveal { opacity: 1; transform: none; }
+}
