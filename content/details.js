@@ -38,11 +38,11 @@ window.SITE_DETAILS = {
       groomFull: "Deepak Baheti",
       profession: "Advocate · Businessman",
       // Draft wording: replace with their real story.
-      story: "An advocate and a businessman, Anukriti and Deepak are beginning a new chapter side by side. We invite you to bless them as they exchange rings and take their first step towards a life together.",
+      story: "An advocate and a businessman, Anukrity and Deepak are beginning a new chapter side by side. We invite you to bless them as they exchange rings and take their first step towards a life together.",
       photo: {
-        src: "assets/images/couple-1-anukriti-deepak.jpg",
-        alt: "Anukriti Bang and Deepak Baheti",
-        label: "Anukriti & Deepak"
+        src: "assets/images/couple-1-anukrity-deepak.jpg",
+        alt: "Anukrity Bang and Deepak Baheti",
+        label: "Anukrity & Deepak"
       }
     },
     two: {   // software engineer side
@@ -72,7 +72,7 @@ window.SITE_DETAILS = {
       grandparents: "Late Shri Ganga Ram (G.R.) Bang & Smt. Tara Devi Bang",
       parentsLabel: "Parents of the Brides",
       parents: "Shri Ashok Kumar Bang & Smt. Seema Bang",
-      address: "Shree Balaji Niwas, [TBD: locality], Kottayam"
+      address: "Shree Balaji Niwas, Kottayam"
     },
     groomOne: {
       title: "Deepak's Family",
@@ -86,7 +86,7 @@ window.SITE_DETAILS = {
       title: "Amal's Family",
       parentsLabel: "Groom's Parents",
       parents: "Shri Shaji Alex & Smt. Renny Shaji",
-      address: "Mannoodu, Changanassery",
+      address: "Mammoodu, Changanacherry",
       grandLabel: "Paternal Grandparents",
       grandparents: "Late Shri P.A. Alexander & Smt. Mary Kutty Alexander"
     }
@@ -105,21 +105,19 @@ window.SITE_DETAILS = {
     timeline: [
       "Couple entries",
       "Dance performances & traditional rituals",
-      "Ring exchange (engagement)"
+      "Ring exchange (engagement) 11:35"
     ],
     venueLabel: "Venue",
     venue: "Chaitanya Auditorium",
     venueAddress: "Thellakom, Kottayam, Kerala",
     mapButton: "View Map & Directions",
     // Paste the Google Maps link. While TBD, the button searches Maps for the venue.
-    mapLink: "https://maps.app.goo.gl/NLYC53rdQCGfXrEe6"
+    mapLink: "https://maps.app.goo.gl/7RDKYkFuEuttP5fZA"
   },
 
   rsvp: {
-    heading: "RSVP",
+    heading: "Will you join us",
     intro: "Kindly let us know if you can join us.",
-    deadlinePrefix: "Please reply by",
-    deadline: "[TBD: RSVP deadline]",
     // Formspree URL or Google Apps Script web app URL
     endpoint: "https://script.google.com/macros/s/AKfycbyCcI7DYiMW5GauIuKYyVt_Vh-LOI13NxbEDWQBGyQg-l8u5lm2mLNvxe7jivANWErC/exec",
     typeLegend: "Who is replying?",
@@ -133,7 +131,7 @@ window.SITE_DETAILS = {
     yes: "Joyfully attending",
     no: "Can't attend",
     wishes: "Wishes",
-    submit: "Send RSVP",
+    submit: "Submit",
     thankYouYes: "Thank you, {name}. We can't wait to celebrate with you.",
     thankYouNo: "Thank you, {name}. You will be missed, and we're grateful for your wishes.",
     noEndpoint: "Online RSVP isn't switched on yet, so your reply has not been sent. Please call or message us instead:",
